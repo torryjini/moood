@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "115100122753",
+    "project_id": "moood-cb860",
+    "storage_bucket": "moood-cb860.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:115100122753:android:b9b3bb69496a378392d780",
+        "android_client_info": {
+          "package_name": "com.example.moood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXz1TZmHrk36YzDInomgXa56ScT_84Tq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
